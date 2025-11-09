@@ -1,0 +1,14 @@
+artifact_uri: file:///home/jupyter/iris-mlops-pipeline/mlruns/503497990391300374/9811b8cd2e454fadbe6851b9902dcdb1/artifacts
+end_time: 1762680678045
+entry_point_name: ''
+experiment_id: '503497990391300374'
+lifecycle_stage: active
+run_id: 9811b8cd2e454fadbe6851b9902dcdb1
+run_name: iris_random_forest
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1762680672179
+status: 3
+tags: []
+user_id: jupyter

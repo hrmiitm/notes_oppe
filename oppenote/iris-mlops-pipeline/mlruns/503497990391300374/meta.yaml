@@ -1,0 +1,6 @@
+artifact_location: file:///home/jupyter/iris-mlops-pipeline/mlruns/503497990391300374
+creation_time: 1762680671634
+experiment_id: '503497990391300374'
+last_update_time: 1762680671634
+lifecycle_stage: active
+name: iris-classification-pipeline

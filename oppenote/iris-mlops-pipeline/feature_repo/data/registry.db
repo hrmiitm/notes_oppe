@@ -1,0 +1,28 @@
+
+B
+$
+__dummy"
+__dummy_idJiris_features
+ØÀÁÈğİRØÀÁÈğİR
+l
+N
+customer_id#Customer ID for iris classification"customer_idJiris_features
+ØÀÁÈ áëRØÀÁÈ áëR1"$4c611e4d-4380-45db-98f3-17e9e247a332*ßÀÁÈğ¦2­
+ö
+iris_featuresiris_featurescustomer_id"
+sepal length (cm)"
+sepal width (cm)"
+petal length (cm)"
+petal width (cm)"
+species*
+versionv1*
+teamml_team2€ç„:§event_timestampZ ../data/raw/iris_train.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢../data/raw/iris_train.parquet’ØÀÁÈÀ‰É3"ØÀÁÈ¨•¾R@b
+customer_id2
+ØÀÁÈ¨“’SßÀÁÈèÜ„
+ßÙ¼¹°¨èbØÀÁÈR•
+’
+,feast.infra.online_stores.sqlite.SqliteTable"b
+C/home/jupyter/iris-mlops-pipeline/feature_repo/data/online_store.dbiris_features_iris_featuresb·event_timestampZ ../data/raw/iris_train.parquetŠ1feast.infra.offline_stores.file_source.FileSource¢../data/raw/iris_train.parquetªiris_features’ØÀÁÈÀ‰É3"ØÀÁÈ¨•¾RŠ-
+
+iris_features
+ØÀÁÈĞ¬ş4ØÀÁÈĞ¬ş4

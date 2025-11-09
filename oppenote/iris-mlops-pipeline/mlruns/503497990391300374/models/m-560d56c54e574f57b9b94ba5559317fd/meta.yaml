@@ -1,0 +1,10 @@
+artifact_location: file:///home/jupyter/iris-mlops-pipeline/mlruns/503497990391300374/models/m-560d56c54e574f57b9b94ba5559317fd/artifacts
+creation_timestamp: 1762680673272
+experiment_id: '503497990391300374'
+last_updated_timestamp: 1762680677942
+model_id: m-560d56c54e574f57b9b94ba5559317fd
+model_type: null
+name: model
+source_run_id: 9811b8cd2e454fadbe6851b9902dcdb1
+status: 2
+status_message: null
